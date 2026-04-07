@@ -1,0 +1,14 @@
+C:\Users\Benny Aragão\Desktop\OOP-Csharp\Ex.00\obj\Debug\net9.0\Ex.00.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Benny Aragão\Desktop\OOP-Csharp\Ex.00\obj\Debug\net9.0\Ex.00.AssemblyInfoInputs.cache
+C:\Users\Benny Aragão\Desktop\OOP-Csharp\Ex.00\obj\Debug\net9.0\Ex.00.AssemblyInfo.cs
+C:\Users\Benny Aragão\Desktop\OOP-Csharp\Ex.00\obj\Debug\net9.0\Ex.00.csproj.CoreCompileInputs.cache
+C:\Users\Benny Aragão\Desktop\OOP-Csharp\Ex.00\bin\Debug\net9.0\Ex.00.exe
+C:\Users\Benny Aragão\Desktop\OOP-Csharp\Ex.00\bin\Debug\net9.0\Ex.00.deps.json
+C:\Users\Benny Aragão\Desktop\OOP-Csharp\Ex.00\bin\Debug\net9.0\Ex.00.runtimeconfig.json
+C:\Users\Benny Aragão\Desktop\OOP-Csharp\Ex.00\bin\Debug\net9.0\Ex.00.dll
+C:\Users\Benny Aragão\Desktop\OOP-Csharp\Ex.00\bin\Debug\net9.0\Ex.00.pdb
+C:\Users\Benny Aragão\Desktop\OOP-Csharp\Ex.00\obj\Debug\net9.0\Ex.00.dll
+C:\Users\Benny Aragão\Desktop\OOP-Csharp\Ex.00\obj\Debug\net9.0\refint\Ex.00.dll
+C:\Users\Benny Aragão\Desktop\OOP-Csharp\Ex.00\obj\Debug\net9.0\Ex.00.pdb
+C:\Users\Benny Aragão\Desktop\OOP-Csharp\Ex.00\obj\Debug\net9.0\Ex.00.genruntimeconfig.cache
+C:\Users\Benny Aragão\Desktop\OOP-Csharp\Ex.00\obj\Debug\net9.0\ref\Ex.00.dll
